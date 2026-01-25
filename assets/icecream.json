@@ -1,0 +1,104 @@
+{
+  "icecreams": [
+    {
+      "id": 0,
+      "name": "Classic Vanilla",
+      "flavour": "Vanilla",
+      "price": 120,
+      "image": "https://www.smalltownwoman.com/wp-content/uploads/2020/06/Vanilla-Ice-Cream-Recipe-Card.jpg",
+      "description": "A smooth and creamy classic vanilla ice cream made with real vanilla beans.",
+      "toppings": ["Chocolate Syrup", "Sprinkles","Caramel Syrup"],
+      "ingredients": ["Milk", "Cream", "Sugar", "Vanilla Extract"]
+    },
+    {
+      "id": 1,
+      "name": "Chocolate Delight",
+      "flavour": "Chocolate",
+      "price": 150,
+      "image": "https://i.pinimg.com/736x/27/81/3c/27813c5a5ee1a068ac9ec470ba22ca52.jpg",
+      "description": "Rich and indulgent chocolate ice cream for true chocolate lovers.",
+      "toppings": ["Choco Chips", "Brownie Bits"],
+      "ingredients": ["Milk", "Cocoa Powder", "Sugar", "Cream"]
+    },
+    {
+      "id": 2,
+      "name": "Strawberry Bliss",
+      "flavour": "Strawberry",
+      "price": 140,
+      "image": "https://media.istockphoto.com/id/1144319008/photo/eating-an-ice-cream-in-florence-italy.webp?a=1&b=1&s=612x612&w=0&k=20&c=vHxkjf06QnXjjRw3J9SkDZ7vEM148OKR1vofG8gdLjI=",
+      "description": "Fresh strawberry ice cream made with real fruit pulp.",
+      "toppings": ["Fresh Strawberries", "Whipped Cream"],
+      "ingredients": ["Milk", "Strawberry Pulp", "Sugar", "Cream"]
+    },
+    {
+      "id": 3,
+      "name": "Mango Magic",
+      "flavour": "Mango",
+      "price": 160,
+      "image": "https://images.unsplash.com/photo-1591677445539-840cc64705f3?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8bWFuZ28lMjBpY2VjcmVhbXxlbnwwfHwwfHx8MA%3D%3D",
+      "description": "A tropical mango ice cream bursting with fruity flavor.",
+      "toppings": ["Mango Chunks", "Nuts"],
+      "ingredients": ["Milk", "Mango Pulp", "Sugar", "Cream"]
+    },
+    {
+      "id": 4,
+      "name": "Butterscotch Crunch",
+      "flavour": "Butterscotch",
+      "price": 170,
+      "image": "https://plus.unsplash.com/premium_photo-1666672952919-b12ecc4baef9?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTN8fGJ1dHRlcnNjb2NodCUyMGNydW5jaCUyMGljZWNyZWFtfGVufDB8fDB8fHww",
+      "description": "Creamy butterscotch ice cream with crunchy caramel bits.",
+      "toppings": ["Caramel Syrup", "Crunchy Nuts"],
+      "ingredients": ["Milk", "Butterscotch Syrup", "Sugar", "Cream"]
+    },
+    {
+  "id": 5,
+  "name": "Mint Choco Chip",
+  "flavour": "Mint",
+  "price": 155,
+  "image": "https://media.istockphoto.com/id/1423816193/photo/homemade-ice-cream-with-chocolate.webp?a=1&b=1&s=612x612&w=0&k=20&c=grUj6yY3rEnceQ3j-69wM1dWnSpn7i6wi5rvC_VMrQ0=",
+  "description": "Refreshing mint ice cream blended with crunchy chocolate chips.",
+  "toppings": ["Choco Chips", "Mint Leaves"],
+  "ingredients": ["Milk", "Cream", "Sugar", "Mint Extract", "Chocolate Chips"]
+},
+{
+  "id": 6,
+  "name": "Cookies & Cream",
+  "flavour": "Cookies and Cream",
+  "price": 180,
+  "image": "https://images.unsplash.com/photo-1650330151133-07fa55c0b189?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8Y29va2llcyUyMGFuZCUyMGNyZWFtJTIwaWNlY3JlYW18ZW58MHx8MHx8fDA%3D",
+  "description": "Creamy vanilla ice cream mixed with crushed chocolate cookies.",
+  "toppings": ["Oreo Crumbs", "Chocolate Syrup"],
+  "ingredients": ["Milk", "Cream", "Sugar", "Chocolate Cookies"]
+},
+{
+  "id": 7,
+  "name": "Pistachio Dream",
+  "flavour": "Pistachio",
+  "price": 190,
+  "image": "https://images.unsplash.com/photo-1603736029103-dafad0eb0906?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8cGlzdGFjaGlvJTIwaWNlY3JlYW18ZW58MHx8MHx8fDA%3D",
+  "description": "Nutty pistachio-flavored ice cream with a rich and creamy texture.",
+  "toppings": ["Chopped Pistachios", "Honey Drizzle"],
+  "ingredients": ["Milk", "Cream", "Sugar", "Pistachio Paste"]
+},
+{
+  "id": 8,
+  "name": "Black Currant Swirl",
+  "flavour": "Black Currant",
+  "price": 165,
+  "image": "https://media.istockphoto.com/id/537312643/photo/blackcurrant-ice-cream.webp?a=1&b=1&s=612x612&w=0&k=20&c=jjrg2iaeYyVcRG27K0JnkK2PIPpT5A_-x3ls-Cm6FZ0=",
+  "description": "Tangy black currant ice cream with beautiful fruit swirls.",
+  "toppings": ["Berry Syrup", "White Chocolate Shavings"],
+  "ingredients": ["Milk", "Cream", "Sugar", "Black Currant Pulp"]
+},
+{
+  "id": 9,
+  "name": "Coffee Mocha",
+  "flavour": "Coffee",
+  "price": 175,
+  "image": "https://images.unsplash.com/photo-1618263616142-7b8815503d05?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Y29mZmVlJTIwbW9jaGElMjBpY2VjcmVhbXxlbnwwfHwwfHx8MA%3D%3D",
+  "description": "Smooth coffee-flavored ice cream with a hint of mocha.",
+  "toppings": ["Coffee Beans", "Chocolate Sauce"],
+  "ingredients": ["Milk", "Cream", "Sugar", "Coffee Extract", "Cocoa"]
+}
+]
+}
