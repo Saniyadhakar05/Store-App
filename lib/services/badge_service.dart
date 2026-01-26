@@ -29,7 +29,9 @@ class CartModel {
 
   // List<Icecreams> get items => itemsId.map((id)=>_icecream.getById(id)).whereType<Icecreams>().toList();
   num get totalprice => uniqueItems.fold(
-      0, (total, current) => total + current.price! * quantityOf(current));
+        0,
+        (total, current) => total + current.price! * quantityOf(current),
+      );
 
   double get shippingCost {
     return uniqueItems.isEmpty ? 0 : 10;
@@ -37,13 +39,17 @@ class CartModel {
 
   double get tax {
     return uniqueItems.fold(
-            0, (sum, val) => sum + (val.price! * quantityOf(val))) *
+          0,
+          (sum, val) => sum + (val.price! * quantityOf(val)),
+        ) *
         0.18;
   }
 
   double get totalCost {
     return uniqueItems.fold(
-            0, (sum, val) => sum + (val.price! * quantityOf(val))) +
+          0,
+          (sum, val) => sum + (val.price! * quantityOf(val)),
+        ) +
         shippingCost +
         tax;
   }
@@ -53,7 +59,7 @@ class Addmutation extends VxMutation<Mystore> {
   Addmutation({required this.ice});
   final Icecreams ice;
   @override
-  perform() {
+  void perform() {
     store!.cartModel.add(ice);
   }
 }
@@ -62,7 +68,7 @@ class Removemutation extends VxMutation<Mystore> {
   Removemutation({required this.ice});
   final Icecreams ice;
   @override
-  perform() {
+  void perform() {
     store!.cartModel.remove(ice);
   }
 }

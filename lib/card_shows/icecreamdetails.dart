@@ -6,8 +6,8 @@ import 'package:velocity_x/velocity_x.dart';
 class Icecreamdetails extends StatelessWidget {
   final Icecream icecream;
   const Icecreamdetails({
-    super.key,
     required this.icecream,
+    super.key,
   });
 
   @override
@@ -27,14 +27,16 @@ class Icecreamdetails extends StatelessWidget {
               height: 300,
             ),
             Padding(
-              padding: const EdgeInsets.all(20.0),
+              padding: const EdgeInsets.all(20),
               child: Row(
                 mainAxisAlignment: MainAxisAlignment.spaceBetween,
                 children: [
                   Text(
                     icecream.name,
                     style: const TextStyle(
-                        fontSize: 20, fontWeight: FontWeight.bold),
+                      fontSize: 20,
+                      fontWeight: FontWeight.bold,
+                    ),
                   ),
                   '\$${icecream.price}'.text.bold.xl2.make(),
                 ],
@@ -52,8 +54,9 @@ class Icecreamdetails extends StatelessWidget {
                     itemCount: icecream.toppings.length,
                     itemBuilder: (context, index) {
                       return ListTile(
-                          minTileHeight: 40,
-                          title: Text(icecream.toppings[index]));
+                        minTileHeight: 40,
+                        title: Text(icecream.toppings[index]),
+                      );
                     },
                   ),
                   'Ingredients'.text.bold.xl2.make(),
@@ -62,13 +65,14 @@ class Icecreamdetails extends StatelessWidget {
                     itemCount: icecream.ingredients.length,
                     itemBuilder: (context, index) {
                       return ListTile(
-                          minTileHeight: 40,
-                          title: Text(icecream.ingredients[index]));
+                        minTileHeight: 40,
+                        title: Text(icecream.ingredients[index]),
+                      );
                     },
-                  )
+                  ),
                 ],
               ),
-            )
+            ),
           ],
         ),
       ),

@@ -1,23 +1,23 @@
-import 'package:store_app/widgets/products.dart';
 import 'package:collection/collection.dart';
+import 'package:store_app/widgets/products.dart';
 
 class IcecreamModel {
   IcecreamModel({List<Icecreams>? icecreams}) : icecreams = icecreams ?? [];
+
+  IcecreamModel.fromJson(Map<String, dynamic> json) {
+    if (json['icecreams'] != null) {
+      icecreams = <Icecreams>[];
+      json['icecreams'].forEach((dynamic v) {
+        icecreams.add(Icecreams.fromJson(v as Map<String, dynamic>));
+      });
+    }
+  }
 
   List<Icecreams> icecreams = [];
   Icecreams? getById(int id) => icecreams.firstWhereOrNull(
         (element) => element.id == id,
       );
   Icecreams getByPosition(int pos) => icecreams[pos];
-
-  IcecreamModel.fromJson(Map<String, dynamic> json) {
-    if (json['icecreams'] != null) {
-      icecreams = <Icecreams>[];
-      json['icecreams'].forEach((dynamic v) {
-        icecreams.add(new Icecreams.fromJson(v as Map<String, dynamic>));
-      });
-    }
-  }
 
   Map<String, dynamic> toJson() {
     return {
@@ -37,14 +37,6 @@ class Icecreams extends Products {
     this.toppings,
     this.ingredients,
   });
-  int id;
-  String? name;
-  String? flavour;
-  int? price;
-  String? image;
-  String? description;
-  List<String>? toppings;
-  List<String>? ingredients;
 
   factory Icecreams.fromJson(Map<String, dynamic> json) {
     return Icecreams(
@@ -58,17 +50,25 @@ class Icecreams extends Products {
       ingredients: json['ingredients'].cast<String>() as List<String>?,
     );
   }
+  int id;
+  String? name;
+  String? flavour;
+  int? price;
+  String? image;
+  String? description;
+  List<String>? toppings;
+  List<String>? ingredients;
 
   Map<String, dynamic> toJson() {
-    final Map<String, dynamic> data = new Map<String, dynamic>();
-    data['id'] = this.id;
-    data['name'] = this.name;
-    data['flavour'] = this.flavour;
-    data['price'] = this.price;
-    data['image'] = this.image;
-    data['description'] = this.description;
-    data['toppings'] = this.toppings;
-    data['ingredients'] = this.ingredients;
+    final data = <String, dynamic>{};
+    data['id'] = id;
+    data['name'] = name;
+    data['flavour'] = flavour;
+    data['price'] = price;
+    data['image'] = image;
+    data['description'] = description;
+    data['toppings'] = toppings;
+    data['ingredients'] = ingredients;
     return data;
   }
 

@@ -53,7 +53,9 @@ class _LoginPageState extends State<LoginPage> {
                     ),
                     Padding(
                       padding: const EdgeInsetsDirectional.symmetric(
-                          vertical: 30, horizontal: 25),
+                        vertical: 30,
+                        horizontal: 25,
+                      ),
                       child: Column(
                         children: [
                           TextFormField(
@@ -72,10 +74,11 @@ class _LoginPageState extends State<LoginPage> {
                                 ),
                               ),
                               enabledBorder: OutlineInputBorder(
-                                  borderRadius: BorderRadius.circular(12),
-                                  borderSide: const BorderSide(
-                                    color: Color(0xFF8D6E63),
-                                  )),
+                                borderRadius: BorderRadius.circular(12),
+                                borderSide: const BorderSide(
+                                  color: Color(0xFF8D6E63),
+                                ),
+                              ),
                               hintStyle: TextStyle(
                                 color: Colors.brown[400],
                                 // fontWeight: FontWeight.bold,
@@ -111,10 +114,11 @@ class _LoginPageState extends State<LoginPage> {
                               filled: true,
                               fillColor: Colors.white70,
                               focusedBorder: OutlineInputBorder(
-                                  borderRadius: BorderRadius.circular(12),
-                                  borderSide: const BorderSide(
-                                    color: Color(0xFF8D6E63),
-                                  )),
+                                borderRadius: BorderRadius.circular(12),
+                                borderSide: const BorderSide(
+                                  color: Color(0xFF8D6E63),
+                                ),
+                              ),
                               enabledBorder: OutlineInputBorder(
                                 borderRadius: BorderRadius.circular(12),
                                 borderSide: const BorderSide(
@@ -156,7 +160,8 @@ class _LoginPageState extends State<LoginPage> {
                             ),
                             child: isLoading
                                 ? CircularProgressIndicator(
-                                    color: Colors.brown[400])
+                                    color: Colors.brown[400],
+                                  )
                                 : Text(
                                     'Log In',
                                     style: GoogleFonts.acme(
@@ -199,6 +204,7 @@ class _LoginPageState extends State<LoginPage> {
 
       if (user != null) {
         // Navigate to home
+        // ignore: use_build_context_synchronously
         await Navigator.pushReplacementNamed(context, Myroutes.homeroute);
       }
     } catch (e) {

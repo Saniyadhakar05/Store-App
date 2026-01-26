@@ -4,17 +4,19 @@ import 'package:store_app/pages/gridview_details.dart';
 import 'package:store_app/widgets/icecream_model.dart';
 
 class GridviewHome extends StatelessWidget {
+  const GridviewHome({required this.icecream, super.key});
   final Icecreams icecream;
-  const GridviewHome({super.key, required this.icecream});
 
   @override
   Widget build(BuildContext context) {
     return InkWell(
-      onTap: () =>
-          Navigator.of(context).push(MaterialPageRoute<GridviewDetails>(
-              builder: (BuildContext context) => GridviewDetails(
-                    icecreams: icecream,
-                  ))),
+      onTap: () => Navigator.of(context).push(
+        MaterialPageRoute<GridviewDetails>(
+          builder: (BuildContext context) => GridviewDetails(
+            icecreams: icecream,
+          ),
+        ),
+      ),
       child: Card(
         elevation: 4,
         child: Column(
@@ -74,7 +76,7 @@ class GridviewHome extends StatelessWidget {
                       ),
                     ],
                   ),
-                )
+                ),
                 // Text(icecream.toppings!.join(', ')),
               ],
             ),

@@ -240,7 +240,7 @@ class _CartViewState extends State<CartView> {
                   ),
                   child: 'Place Order'.text.bold.white.make(),
                 ),
-              )
+              ),
             ],
           );
         },

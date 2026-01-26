@@ -6,7 +6,7 @@ import 'package:store_app/widgets/icecream_model.dart';
 import 'package:velocity_x/velocity_x.dart';
 
 class GridviewDetails extends StatelessWidget {
-  const GridviewDetails({super.key, required this.icecreams});
+  const GridviewDetails({required this.icecreams, super.key});
   final Icecreams icecreams;
 
   @override
@@ -29,12 +29,10 @@ class GridviewDetails extends StatelessWidget {
               child: Padding(
                 padding: const EdgeInsets.all(20),
                 child: Column(
-                  mainAxisAlignment: MainAxisAlignment.start,
-                  crossAxisAlignment: CrossAxisAlignment.center,
                   children: [
                     icecreams.name!.text.bold.xl2.make(),
                     20.heightBox,
-                    '${icecreams.description!}'.text.make(),
+                    icecreams.description!.text.make(),
                     10.heightBox,
                     'Flavour:  ${icecreams.flavour!}.'
                         .text
@@ -85,7 +83,6 @@ class GridviewDetails extends StatelessWidget {
                               VxToast.show(
                                 context,
                                 msg: 'Added to Cart',
-                                position: VxToastPosition.bottom,
                               );
                             },
                             style: ElevatedButton.styleFrom(
@@ -103,7 +100,7 @@ class GridviewDetails extends StatelessWidget {
                 ),
               ),
             ),
-          )
+          ),
         ],
       ),
     );

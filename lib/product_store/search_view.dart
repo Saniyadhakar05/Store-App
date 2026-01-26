@@ -43,7 +43,7 @@ class _SearchViewState extends State<SearchView> {
       child: SearchBar(
         controller: controller,
         focusNode: focusNode,
-        leading: Icon(Icons.search),
+        leading: const Icon(Icons.search),
         hintText: 'Search here...',
       ),
     );
@@ -55,7 +55,7 @@ class _SearchViewState extends State<SearchView> {
     final filteredproducts = model.search(query);
     return Scaffold(
       appBar: AppBar(
-        title: Text('Icecreams'),
+        title: const Text('Icecreams'),
         centerTitle: true,
       ),
       body: Column(

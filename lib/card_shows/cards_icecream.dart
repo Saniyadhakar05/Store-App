@@ -90,9 +90,9 @@ class CardsIcecream extends StatelessWidget {
 
 class IcecreamCard extends StatelessWidget {
   const IcecreamCard({
-    Key? key,
+    super.key,
     this.icecreams,
-  }) : super(key: key);
+  });
 
   final List<Icecream>? icecreams;
 
@@ -106,25 +106,26 @@ class IcecreamCard extends StatelessWidget {
         autoPlay: true,
         enlargeCenterPage: true,
         viewportFraction: 0.85,
-        enableInfiniteScroll: true,
         itemBuilder: (context, index) {
           final icecreamData = icecreams![index];
           return Card(
-              color: Colors.transparent,
-              shape: RoundedRectangleBorder(
-                borderRadius: BorderRadiusGeometry.circular(10),
-              ),
-              child: Stack(
-                fit: StackFit.expand,
-                children: [
-                  ClipRRect(
-                      borderRadius: BorderRadiusGeometry.circular(10),
-                      child: Image.network(
-                        icecreamData.image,
-                        fit: BoxFit.cover,
-                      )),
-                ],
-              ));
+            color: Colors.transparent,
+            shape: RoundedRectangleBorder(
+              borderRadius: BorderRadiusGeometry.circular(10),
+            ),
+            child: Stack(
+              fit: StackFit.expand,
+              children: [
+                ClipRRect(
+                  borderRadius: BorderRadiusGeometry.circular(10),
+                  child: Image.network(
+                    icecreamData.image,
+                    fit: BoxFit.cover,
+                  ),
+                ),
+              ],
+            ),
+          );
         },
       ),
     );

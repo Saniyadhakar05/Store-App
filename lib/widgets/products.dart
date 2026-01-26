@@ -9,8 +9,7 @@ class Products {
     final res = await rootBundle.loadString('assets/icecream.json');
     final decode = jsonDecode(res) as Map<String, dynamic>;
     final icecream = IcecreamModel.fromJson(decode);
-    final store = VxState.store as Mystore;
-    store.icecreams = icecream;
+    final store = VxState.store as Mystore..icecreams = icecream;
     store.cartModel.icecreams = icecream;
     return icecream.icecreams;
   }

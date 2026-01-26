@@ -29,7 +29,6 @@ class ProductsItem extends StatelessWidget {
           VxToast.show(
             context,
             msg: 'Added to Cart',
-            position: VxToastPosition.bottom,
           );
         },
       ),

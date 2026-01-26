@@ -1,5 +1,4 @@
 class IcecreamData {
-  List<Icecream> icecreams;
   // Icecream getById(int id) => icecreams.firstWhere((element) => element.id == id, orElse: null);
   // Icecream getByPosition(int pos) =>icecreams[pos];
 
@@ -14,6 +13,7 @@ class IcecreamData {
           .toList(),
     );
   }
+  List<Icecream> icecreams;
 
   Map<String, dynamic> toJson() {
     return {
@@ -23,15 +23,6 @@ class IcecreamData {
 }
 
 class Icecream {
-  int id;
-  String name;
-  String flavour;
-  int price;
-  String image;
-  String description;
-  List<String> toppings;
-  List<String> ingredients;
-
   Icecream({
     required this.id,
     required this.name,
@@ -57,6 +48,14 @@ class Icecream {
       ingredients: List<String>.from(json['ingredients'] as List),
     );
   }
+  int id;
+  String name;
+  String flavour;
+  int price;
+  String image;
+  String description;
+  List<String> toppings;
+  List<String> ingredients;
 
   Map<String, dynamic> toJson() {
     return {
