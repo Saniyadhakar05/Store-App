@@ -27,3 +27,9 @@ jobs:
       includes: |
         **/*.md
       modified_files_only: false
+
+    with:
+      coverage_excludes: |
+        **/*.g.dart
+        **/l10n/**
+
