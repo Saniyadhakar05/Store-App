@@ -2,19 +2,19 @@ import 'package:store_app/widgets/products.dart';
 import 'package:collection/collection.dart';
 
 class IcecreamModel {
-  IcecreamModel({List<Icecreams>? icecreams})
-      : icecreams = icecreams ?? [];
-      
-  List<Icecreams> icecreams = [];
-  Icecreams? getById(int id) => icecreams.firstWhereOrNull((element) => element.id == id,);
-  Icecreams getByPosition(int pos) =>icecreams[pos];
+  IcecreamModel({List<Icecreams>? icecreams}) : icecreams = icecreams ?? [];
 
+  List<Icecreams> icecreams = [];
+  Icecreams? getById(int id) => icecreams.firstWhereOrNull(
+        (element) => element.id == id,
+      );
+  Icecreams getByPosition(int pos) => icecreams[pos];
 
   IcecreamModel.fromJson(Map<String, dynamic> json) {
     if (json['icecreams'] != null) {
       icecreams = <Icecreams>[];
       json['icecreams'].forEach((dynamic v) {
-        icecreams.add(new Icecreams.fromJson(v as Map<String,dynamic>));
+        icecreams.add(new Icecreams.fromJson(v as Map<String, dynamic>));
       });
     }
   }
@@ -27,16 +27,16 @@ class IcecreamModel {
 }
 
 class Icecreams extends Products {
-
-  Icecreams (
-      {required this.id,
-      this.name,
-      this.flavour,
-      this.price,
-      this.image,
-      this.description,
-      this.toppings,
-      this.ingredients,});
+  Icecreams({
+    required this.id,
+    this.name,
+    this.flavour,
+    this.price,
+    this.image,
+    this.description,
+    this.toppings,
+    this.ingredients,
+  });
   int id;
   String? name;
   String? flavour;
@@ -48,14 +48,14 @@ class Icecreams extends Products {
 
   factory Icecreams.fromJson(Map<String, dynamic> json) {
     return Icecreams(
-    id: json['id'] as int,
-    name : json['name'] as String?,
-    flavour : json['flavour'] as String?,
-    price : json['price'] as int?,
-    image : json['image'] as String?,
-    description : json['description'] as String?,
-    toppings : json['toppings'].cast<String>() as List<String>?,
-    ingredients : json['ingredients'].cast<String>() as List<String>?,
+      id: json['id'] as int,
+      name: json['name'] as String?,
+      flavour: json['flavour'] as String?,
+      price: json['price'] as int?,
+      image: json['image'] as String?,
+      description: json['description'] as String?,
+      toppings: json['toppings'].cast<String>() as List<String>?,
+      ingredients: json['ingredients'].cast<String>() as List<String>?,
     );
   }
 
@@ -71,6 +71,7 @@ class Icecreams extends Products {
     data['ingredients'] = this.ingredients;
     return data;
   }
+
   @override
   String toString() {
     return 'Name- $flavour , Price- $price';

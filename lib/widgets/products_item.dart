@@ -16,20 +16,23 @@ class ProductsItem extends StatelessWidget {
       leading: CircleAvatar(
         backgroundImage: CachedNetworkImageProvider(icecream.image!),
       ),
-      title: Text(icecream.flavour!,
+      title: Text(
+        icecream.flavour!,
       ),
       subtitle: Text('₨ ${icecream.price!}'),
-      trailing:IconButton(
-            icon: const Icon(Icons.shopping_cart_outlined),
-            onPressed: () {
-             Addmutation(ice: icecream);
-              Provider.of<AppState>(context, listen: false)
+      trailing: IconButton(
+        icon: const Icon(Icons.shopping_cart_outlined),
+        onPressed: () {
+          Addmutation(ice: icecream);
+          Provider.of<AppState>(context, listen: false)
               .addProductsNotify(icecream.id);
-              VxToast.show(context, msg: 'Added to Cart',
-              position: VxToastPosition.bottom,
-              );
-            },
-            ),
+          VxToast.show(
+            context,
+            msg: 'Added to Cart',
+            position: VxToastPosition.bottom,
           );
+        },
+      ),
+    );
   }
 }

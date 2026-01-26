@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'package:store_app/widgets/app_state.dart';
 import 'package:store_app/widgets/products_item.dart';
+
 // import 'package:velocity_x/velocity_x.dart';
 class SearchView extends StatefulWidget {
   const SearchView({super.key});
@@ -12,13 +13,14 @@ class SearchView extends StatefulWidget {
 
 class _SearchViewState extends State<SearchView> {
   late final TextEditingController controller;
-  late final FocusNode focusNode ;
+  late final FocusNode focusNode;
   String query = '';
-  
+
   @override
   void initState() {
     super.initState();
-    controller = TextEditingController(text: query)..addListener(onQueryChanged);
+    controller = TextEditingController(text: query)
+      ..addListener(onQueryChanged);
     focusNode = FocusNode();
   }
 
@@ -29,13 +31,13 @@ class _SearchViewState extends State<SearchView> {
     focusNode.dispose();
   }
 
-  void onQueryChanged(){
+  void onQueryChanged() {
     setState(() {
       query = controller.text;
     });
   }
-  
-  Widget buildSearchBox(){
+
+  Widget buildSearchBox() {
     return Padding(
       padding: const EdgeInsets.all(10),
       child: SearchBar(
@@ -59,11 +61,14 @@ class _SearchViewState extends State<SearchView> {
       body: Column(
         children: [
           buildSearchBox(),
-          Expanded(child: ListView.builder(
-            itemCount: filteredproducts.length,
-            itemBuilder: (context, index){
-              return ProductsItem(icecream: filteredproducts[index]);
-              },),),
+          Expanded(
+            child: ListView.builder(
+              itemCount: filteredproducts.length,
+              itemBuilder: (context, index) {
+                return ProductsItem(icecream: filteredproducts[index]);
+              },
+            ),
+          ),
         ],
       ),
     );

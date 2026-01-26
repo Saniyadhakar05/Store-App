@@ -13,18 +13,21 @@ class CartItems extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    
-    return SafeArea(child: ListTile(
-         leading: CircleAvatar(
+    return SafeArea(
+      child: ListTile(
+        leading: CircleAvatar(
           backgroundImage: CachedNetworkImageProvider(icecream.image!),
         ),
-        title: Text(icecream.flavour!,
+        title: Text(
+          icecream.flavour!,
         ),
         // ignore: lines_longer_than_80_chars
-        subtitle: '${quantity>1? '$quantity x ': ''} ₨ ${icecream.price!}'.text.make(),
+        subtitle: '${quantity > 1 ? '$quantity x ' : ''} ₨ ${icecream.price!}'
+            .text
+            .make(),
         trailing: 'Rs ${icecream.price! * quantity}'.text.lg.make(),
       ),
-      );
+    );
   }
 }
 
@@ -37,11 +40,15 @@ class RemoveCart extends StatelessWidget {
   Widget build(BuildContext context) {
     return ListTile(
       leading: const Icon(Icons.cancel_outlined),
-      title: '${icecream.flavour} ${quantity>1? '($quantity)':''}'.text.make(),
-      trailing: IconButton(onPressed: () {
-        Removemutation(ice: icecream);
-      }, 
-      icon: const Icon(Icons.remove_circle_outline_outlined),),
+      title: '${icecream.flavour} ${quantity > 1 ? '($quantity)' : ''}'
+          .text
+          .make(),
+      trailing: IconButton(
+        onPressed: () {
+          Removemutation(ice: icecream);
+        },
+        icon: const Icon(Icons.remove_circle_outline_outlined),
+      ),
     );
   }
 }

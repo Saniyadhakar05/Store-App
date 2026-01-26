@@ -38,11 +38,13 @@ Future<void> bootstrap(FutureOr<Widget> Function() builder) async {
 
   // Add cross-flavor configuration here
 
-  runApp(VxState(
-    store: Mystore(),
-    child: ChangeNotifierProvider<AppState>(
-      create: (context) => AppState()..loadProducts(),
-      child: await builder(),),
-  ),
-    );
+  runApp(
+    VxState(
+      store: Mystore(),
+      child: ChangeNotifierProvider<AppState>(
+        create: (context) => AppState()..loadProducts(),
+        child: await builder(),
+      ),
+    ),
+  );
 }

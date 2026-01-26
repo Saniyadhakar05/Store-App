@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 
- class Styles{
+class Styles {
   Styles({required this.textTheme});
 
   final TextTheme textTheme;
-  
+
   static ColorScheme lightScheme() {
     return const ColorScheme(
       brightness: Brightness.light,

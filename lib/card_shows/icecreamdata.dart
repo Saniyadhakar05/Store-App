@@ -1,6 +1,5 @@
-
 class IcecreamData {
-  List<Icecream> icecreams ;
+  List<Icecream> icecreams;
   // Icecream getById(int id) => icecreams.firstWhere((element) => element.id == id, orElse: null);
   // Icecream getByPosition(int pos) =>icecreams[pos];
 
@@ -10,7 +9,9 @@ class IcecreamData {
     final list = json['icecreams'] as List? ?? [];
 
     return IcecreamData(
-      icecreams: list.map((e) => Icecream.fromJson(e as Map<String,dynamic>)).toList(),
+      icecreams: list
+          .map((e) => Icecream.fromJson(e as Map<String, dynamic>))
+          .toList(),
     );
   }
 
@@ -20,6 +21,7 @@ class IcecreamData {
     };
   }
 }
+
 class Icecream {
   int id;
   String name;
@@ -44,15 +46,15 @@ class Icecream {
   factory Icecream.fromJson(Map<String, dynamic> json) {
     return Icecream(
       id: int.tryParse(json['id'].toString()) ?? 0,
-      name: json['name']as String? ?? '',
-      flavour: json['flavour']as String? ?? '',
+      name: json['name'] as String? ?? '',
+      flavour: json['flavour'] as String? ?? '',
       price: int.tryParse(json['price'].toString()) ?? 0,
-      image: json['image']as String? ?? '',
-      description: json['description']as String? ?? '',
+      image: json['image'] as String? ?? '',
+      description: json['description'] as String? ?? '',
       toppings: json['toppings'] == null
-        ? <String>[]
-        :List<String>.from(json['toppings']as List),
-      ingredients: List<String>.from(json['ingredients']as List),
+          ? <String>[]
+          : List<String>.from(json['toppings'] as List),
+      ingredients: List<String>.from(json['ingredients'] as List),
     );
   }
 

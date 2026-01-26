@@ -10,9 +10,9 @@ class App extends StatelessWidget {
   const App({super.key});
 
   Widget get startPage {
-  final user = FirebaseAuth.instance.currentUser;
-  return user == null ? const LoginPage() : const HomeView();
-}
+    final user = FirebaseAuth.instance.currentUser;
+    return user == null ? const LoginPage() : const HomeView();
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -33,25 +33,24 @@ class App extends StatelessWidget {
             ),
           );
         }
-      return MaterialApp(
-        theme: ThemeData(
-          useMaterial3: true,
-          colorScheme: Styles.lightScheme(),
-        ),
-        darkTheme: ThemeData(
-          useMaterial3: true,
-          colorScheme: Styles.darkScheme(),
-        ),
-        localizationsDelegates: AppLocalizations.localizationsDelegates,
-        supportedLocales: AppLocalizations.supportedLocales,
-        home: startPage,
-        debugShowCheckedModeBanner: false,
-         routes: {
-    '/loginroute': (context) => const LoginPage(),
-    '/homeroute': (context) => const HomeView(), 
-
-         },
-      );
+        return MaterialApp(
+          theme: ThemeData(
+            useMaterial3: true,
+            colorScheme: Styles.lightScheme(),
+          ),
+          darkTheme: ThemeData(
+            useMaterial3: true,
+            colorScheme: Styles.darkScheme(),
+          ),
+          localizationsDelegates: AppLocalizations.localizationsDelegates,
+          supportedLocales: AppLocalizations.supportedLocales,
+          home: startPage,
+          debugShowCheckedModeBanner: false,
+          routes: {
+            '/loginroute': (context) => const LoginPage(),
+            '/homeroute': (context) => const HomeView(),
+          },
+        );
       },
     );
   }

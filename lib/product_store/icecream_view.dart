@@ -9,17 +9,17 @@ class IcecreamView extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Expanded(
-      child:  Consumer<AppState>(
-              builder: (context, value, child){
-                final product = value.getProducts;
-                return ListView.builder(
-                  itemCount: product.length,
-                  itemBuilder: (context, index){
-                    return ProductsItem(icecream: product[index]);
-                },);
-              },
-              ),
+      child: Consumer<AppState>(
+        builder: (context, value, child) {
+          final product = value.getProducts;
+          return ListView.builder(
+            itemCount: product.length,
+            itemBuilder: (context, index) {
+              return ProductsItem(icecream: product[index]);
+            },
+          );
+        },
+      ),
     );
-    
   }
 }
