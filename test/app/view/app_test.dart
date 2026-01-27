@@ -1,17 +1,14 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:store_app/counter/view/counter_page.dart';
+import 'package:store_app/app/view/app.dart';
 
 void main() {
-  testWidgets('renders CounterPage', (tester) async {
-  await tester.pumpWidget(
-    const MaterialApp(
-      home: CounterPage(), // render CounterPage directly
-    ),
-  );
-  expect(find.byType(CounterPage), findsOneWidget);
-  expect(find.byType(CounterView), findsOneWidget);
+  
+  testWidgets('shows loading indicator while Firebase initializes',
+    (tester) async {
+  await tester.pumpWidget(const App());
 
-  }
-  );
+  expect(find.byType(CircularProgressIndicator), findsOneWidget);
+});
+
 }
