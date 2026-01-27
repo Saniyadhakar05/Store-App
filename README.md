@@ -78,7 +78,6 @@ lib/
 3. Add Firebase configuration files
 
    * `google-services.json` (Android)
-   * `GoogleService-Info.plist` (iOS)
 
 4. Run the app
 
