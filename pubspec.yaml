@@ -10,7 +10,7 @@ dependencies:
   bloc: ^8.1.4
   cached_network_image: ^3.4.1
   collection: any
-  firebase_auth: ^6.1.4
+  firebase_auth: ^6.2.0
   firebase_core: ^4.4.0
   flutter:
     sdk: flutter
