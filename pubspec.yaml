@@ -11,7 +11,7 @@ dependencies:
   cached_network_image: ^3.4.1
   collection: any
   firebase_auth: ^6.1.4
-  firebase_core: ^4.4.0
+  firebase_core: ^4.5.0
   flutter:
     sdk: flutter
   flutter_bloc: ^8.1.6
